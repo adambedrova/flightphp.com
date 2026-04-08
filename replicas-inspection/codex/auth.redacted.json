@@ -1,0 +1,10 @@
+{
+  "OPENAI_API_KEY": null,
+  "tokens": {
+    "id_token": "REDACTED",
+    "access_token": "REDACTED",
+    "refresh_token": "REDACTED",
+    "account_id": "bb8c6743-669f-4bca-8678-f97ecc57a68e"
+  },
+  "last_refresh": "2026-04-08T16:03:07.054Z"
+}
